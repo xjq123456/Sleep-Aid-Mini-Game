@@ -1,69 +1,69 @@
-# React + TypeScript + Vite
+# 🐍 助眠小游戏 - 贪吃蛇
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+> 一个让你在失眠时找到人生意义的游戏
 
-Currently, two official plugins are available:
+## 简介
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+这不是普通的贪吃蛇，这是**助眠神器**！当你躺在床上数羊数到第999只时，不如来玩这个游戏。看着那条绿色的小蛇在屏幕上慢慢蠕动，你会发现...原来失眠也可以这么有趣。
 
-## Expanding the ESLint configuration
+## 特色功能
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- 🎮 **经典玩法**：控制小蛇吃食物，越长越胖（就像你的肚子）
+- 🚀 **渐进加速**：每吃3个食物就加速，让你在困意中保持清醒
+- 🏆 **分数系统**：记录你的最高分，证明你曾经清醒过
+- 💀 **死亡机制**：撞墙或撞自己就GG，就像现实一样残酷
+- 🔄 **一键重启**：游戏结束？没关系，人生可以重来
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 在线体验
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+**立即体验**：[http://1.95.15.102:3000](http://1.95.15.102:3000)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+> 温馨提示：建议在夜深人静时使用，效果更佳
+
+## 操作说明
+
+- ⬆️ **上箭头**：让小蛇向上爬（虽然它没有脚）
+- ⬇️ **下箭头**：让小蛇向下滑（像滑滑梯一样）
+- ⬅️ **左箭头**：让小蛇向左扭（扭扭更健康）
+- ➡️ **右箭头**：让小蛇向右游（游泳健身）
+
+## 技术栈
+
+- **React 19** - 因为19比18更年轻
+- **TypeScript** - 让代码更严谨，让bug更少
+- **Vite** - 比Webpack快，比你的反应还快
+- **Canvas** - 纯手绘，每一帧都是艺术
+
+## 开发说明
+
+```bash
+# 安装依赖（如果你觉得无聊的话）
+npm install
+
+# 启动开发服务器
+npm run dev
+
+# 构建生产版本
+npm run build
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 免责声明
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+- 本游戏不保证能让你睡着
+- 本游戏不保证能让你清醒
+- 本游戏只保证让你更无聊
+- 如果因为玩游戏而失眠，我们不负责
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 最后
+
+如果你玩了这个游戏还是睡不着，建议：
+1. 数数你吃了多少个食物
+2. 想想为什么小蛇总是撞墙
+3. 考虑一下人生的意义
+4. 或者直接关掉电脑睡觉
+
+---
+
+**记住**：最好的助眠方式就是让自己无聊到极致。而这个游戏，就是为此而生的。
+
+*愿每个失眠的夜晚，都有小蛇陪伴* 🐍✨
